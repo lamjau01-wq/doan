@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\QuanLyThuoc\\WindowsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|E:\\QuanLyThuoc\\WindowsApp1\\windowsapp1\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|solutionrelative:windowsapp1\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|WindowsApp1||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|e:\\quanlythuoc\\windowsapp1\\windowsapp1\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|solutionrelative:windowsapp1\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|e:\\quanlythuoc\\windowsapp1\\windowsapp1\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|solutionrelative:windowsapp1\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|e:\\quanlythuoc\\windowsapp1\\windowsapp1\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|solutionrelative:windowsapp1\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|E:\\QuanLyThuoc\\WindowsApp1\\windowsapp1\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|solutionrelative:windowsapp1\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|E:\\QuanLyThuoc\\WindowsApp1\\windowsapp1\\form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|solutionrelative:windowsapp1\\form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|E:\\QuanLyThuoc\\WindowsApp1\\windowsapp1\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|solutionrelative:windowsapp1\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|E:\\QuanLyThuoc\\WindowsApp1\\windowsapp1\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|solutionrelative:windowsapp1\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6288C438-BAF1-4D1D-90D6-9D615716B4CA}|WindowsApp1\\WindowsApp1.vbproj|e:\\quanlythuoc\\windowsapp1\\windowsapp1\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|8998e48e-b89a-4034-b66e-353d8c1fdc2e"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form3.vb",
+              "DocumentMoniker": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form3.vb",
+              "RelativeDocumentMoniker": "WindowsApp1\\Form3.vb",
+              "ToolTip": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form3.vb",
+              "RelativeToolTip": "WindowsApp1\\Form3.vb",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAzwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-04T14:29:08.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form1.vb",
+              "RelativeDocumentMoniker": "WindowsApp1\\Form1.vb",
+              "ToolTip": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form1.vb",
+              "RelativeToolTip": "WindowsApp1\\Form1.vb",
+              "ViewState": "AgIAALsAAAAAAAAAAAAAAHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-04T13:54:52.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.vb",
+              "DocumentMoniker": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form2.vb",
+              "RelativeDocumentMoniker": "WindowsApp1\\Form2.vb",
+              "ToolTip": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form2.vb",
+              "RelativeToolTip": "WindowsApp1\\Form2.vb",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAIwDcAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-04T13:13:47.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WindowsApp1",
+              "DocumentMoniker": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\WindowsApp1.vbproj",
+              "RelativeDocumentMoniker": "WindowsApp1\\WindowsApp1.vbproj",
+              "ToolTip": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\WindowsApp1.vbproj",
+              "RelativeToolTip": "WindowsApp1\\WindowsApp1.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-06-02T01:37:19.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form3.vb [Design]",
+              "DocumentMoniker": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form3.vb",
+              "RelativeDocumentMoniker": "WindowsApp1\\Form3.vb",
+              "ToolTip": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form3.vb [Design]",
+              "RelativeToolTip": "WindowsApp1\\Form3.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-03T13:59:17.678Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form4.vb [Design]",
+              "DocumentMoniker": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form4.vb",
+              "RelativeDocumentMoniker": "WindowsApp1\\Form4.vb",
+              "ToolTip": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form4.vb [Design]",
+              "RelativeToolTip": "WindowsApp1\\Form4.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-02T14:16:08.957Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form5.vb [Design]",
+              "DocumentMoniker": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form5.vb",
+              "RelativeDocumentMoniker": "WindowsApp1\\Form5.vb",
+              "ToolTip": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form5.vb [Design]",
+              "RelativeToolTip": "WindowsApp1\\Form5.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-02T14:16:21.423Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form1.vb",
+              "RelativeDocumentMoniker": "WindowsApp1\\Form1.vb",
+              "ToolTip": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form1.vb [Design]",
+              "RelativeToolTip": "WindowsApp1\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-31T01:06:27.244Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form2.vb [Design]",
+              "DocumentMoniker": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form2.vb",
+              "RelativeDocumentMoniker": "WindowsApp1\\Form2.vb",
+              "ToolTip": "E:\\QuanLyThuoc\\WindowsApp1\\WindowsApp1\\Form2.vb [Design]",
+              "RelativeToolTip": "WindowsApp1\\Form2.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-31T01:24:02.754Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
